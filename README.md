@@ -1,6 +1,6 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=000080&height=120&section=header&text=Rafael+Alves&fontSize=50&fontColor=fff&animation=twinkling&fontAlignY=40"/>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=fff&size=30&center=true&vCenter=true&width=1000&lines=Hi,+I'm+Rafael+Alves!;21+years+old,+from+São+Paulo,+Brazil.;Student+of+Computer+Science.;Welcome+to+my+GitHub!+🌟)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=fff&size=30&center=true&vCenter=true&width=1000&lines=Hi,+I'm+Rafael+Alves!;21+years+old,+from+São+Paulo,+Brazil.;Back-End+Developer.;Welcome+to+my+GitHub!+🌟)](https://git.io/typing-svg)
 
 
 <img src="src/Developer.gif" alt="mexendo no computador" min-width="200px" max-width="200px" width="200px" align="right">
